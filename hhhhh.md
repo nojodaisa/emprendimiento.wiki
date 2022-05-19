@@ -1,0 +1,1 @@
+![](https://github.com/nojodaisa/emprendimiento/blob/main/gojo%20(1).jpg)
